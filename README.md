@@ -20,13 +20,13 @@ de la que te hablaremos más adelante.
 Esta es una práctica individual que se divide en dos tareas
 principales, que realizarás en dos semanas consecutivas:
 
-1.  **Tarea 1: Diseño** (`15/09/2024T00:00` - `21/09/2024T23:59`)
+1.  **Tarea 1: Diseño** (`15/09/2025T00:00` - `21/09/2025T23:59`)
 
     Durante esta primera semana, te centrarás en el diseño. El
     resultado que esperamos es un documento que describa tu propuesta
     de diseño.
 
-2.  **Tarea 2: Revisión por pares** (`22/09/2023T00:00` - `26/09/2023T23:59`)
+2.  **Tarea 2: Revisión por pares** (`22/09/2025T00:00` - `28/09/2025T23:59`)
 
     La siguiente semana, participarás en una fase de [revisión por
     pares](https://en.wikipedia.org/wiki/Peer_review). Aquí, tendrás
